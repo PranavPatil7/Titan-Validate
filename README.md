@@ -1,4 +1,4 @@
-# hw-validation-suite
+# Titan Validate – Intelligent Data Center System Validation Framework                                      
 
 A production-style Python automation framework for real hardware and SSD validation,
 built as a portfolio project demonstrating skills for hardware validation engineering roles.
